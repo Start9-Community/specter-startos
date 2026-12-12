@@ -22,4 +22,4 @@ platform manifest digest.
 - Update `images.specter.source.dockerBuild.buildArgs.IMAGE`
   in `startos/manifest/index.ts` using the verified tag and digest:
   `ghcr.io/cryptoadvance/specter-desktop:<tagName>@sha256:<digest>`.
-- Preserve the CA-store and certifi refresh in the root Dockerfile.
+- Preserve the system CA-store refresh and both CA-bundle checks in the root Dockerfile.

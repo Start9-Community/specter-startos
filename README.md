@@ -35,7 +35,7 @@
 
 ## Image and Container Runtime
 
-One upstream image. The root `Dockerfile` upgrades its CA store and certifi, a temporary layer that comes out once upstream ships an image built on fixed stores.
+One upstream image. The root `Dockerfile` upgrades its system CA store and verifies both CA bundles, a temporary layer that comes out once upstream ships an image built on fixed stores.
 
 | Property      | Value                                                       |
 | ------------- | ----------------------------------------------------------- |
